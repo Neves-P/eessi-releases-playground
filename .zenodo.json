@@ -4,7 +4,8 @@
   "description": "Tools for creating coordinated, citable releases of the European Environment for Scientific Software Installations (EESSI).",
   "creators": [
     {
-      "name": "EESSI Community"
+      "name": "EESSI Community",
+      "type": "organizational"
     }
   ],
   "keywords": [
