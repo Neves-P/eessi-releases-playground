@@ -1,7 +1,7 @@
 {
   "title": "EESSI - European Environment for Scientific Software Installations",
   "upload_type": "software",
-  "description": "Tools for creating coordinated, citable releases of the European Environment for Scientific Software Installations (EESSI).",
+  "description": "<p>This archive documents a coordinated revision of the European Environment for Scientific Software Installations (EESSI). The revision manifest identifies the exact component releases and their version-specific DOIs, and records the deployed software environment using a named CVMFS snapshot, its repository revision, and its root catalog hash.</p><p>Cite this record when referring to the coordinated EESSI revision as a whole. The archive contains the revision manifest and the tooling used to create it; it does not contain the deployed software tree. The component releases are archived separately, and the software is distributed through the <code>software.eessi.io</code> CVMFS repository.</p>",
   "creators": [
     {
       "name": "EESSI Community"
@@ -21,5 +21,18 @@
   ],
   "access_right": "open",
   "license": "GPL-2.0-only",
-  "language": "eng"
+  "language": "eng",
+
+  "related_identifiers": [
+    {
+      "identifier": "https://www.eessi.io/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.eessi.io/docs/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
 }
